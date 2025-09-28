@@ -1,1 +1,1 @@
-Git Research
+# What is Git?
