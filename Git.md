@@ -18,3 +18,4 @@ Git enables developer teams work with a remote repository through a local reposi
 * git commit -> saves changes
 * git push -> sends commit to remote repo
 * git pull -> fetches updates from remote
+* git branch -> switches to another branch
