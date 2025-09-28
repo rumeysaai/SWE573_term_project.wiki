@@ -10,6 +10,11 @@ It helps developers track changes in files over time. It allows you to:
 * Tracking of who changed what and when
 * Revert changes to previous state if user needed
 * Collaborate with teammates who work on same project
-### How does Git works?
-
+### How does Git work?
+Git enables developer teams work with a remote repository through a local repository which is a copy of the remote repository
 ### Git Commands
+git clone -> to copy an existing repository from a remote repository 
+git state -> shows the current state of working directory
+git commit -> saves changes
+git push -> sends commit to remote repo
+git pull -> fetches updates from remote
