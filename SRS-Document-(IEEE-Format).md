@@ -76,40 +76,40 @@ Super admin can manage system issues.
 ## 3. Specific Requirements
 ### 3.1 Functional Requirements
 3.1.1. Service Map & Offers
-FR-1. The System shall display an interactive Service Map showing all active Offers and Needs to all users.
-FR-2. A User shall be able to create a new post (Offer/Need) that includes a title, description, at least one tag, estimated duration (in hours), and a user-defined location/region.
-FR-3. A User shall be able to edit, update, and delete only their own posts.
-FR-4. A User shall be able to use a private, one-to-one chat interface to view message/negotiation history with another user.
-FR-5. A User shall be able to utilize a negotiation mechanism (e.g., a time-boxed deal proposal) to formalize an exchange agreement with another user.
-FR-6. A User shall be able to choose to display their profile anonymously to other Standard Users.
-3.1.2. Semantic Tags
-FR-7. The System shall require a User to include at least one semantic tag (e.g., tutoring, cooking) when creating a post.
-FR-8.A User shall be able to view semantic tags displayed as filterable elements in the search interface and on the Service Map.
-3.1.3. TimeBank System
-FR-9. Both the Provider and the Receiver shall be able to approve a service as completed via a confirmation system to trigger the TimeBank transaction.
-FR-10. The System shall automatically assign and track each User's TimeBank balance, measured in hours.
-FR-11. The System shall automatically credit each new User with an initial TimeBank balance of 3 hours upon successful sign-up.
-FR-12. The System shall automatically update the TimeBank balance by subtracting hours from the Receiver and adding the same hours to the Provider upon mutual confirmation of service completion (FR-9).
-FR-13. A User shall be able to view their complete transaction history, showing all earned and spent TimeBank hours.
-3.1.4. Community Forums & User Profiles
-FR-14. A User shall be able to access general discussion forums- to share ideas, stories, and organize collective activities.
-FR-15. A User shall be able to post new topics, comment on posts, reply to comments, and "like" forum messages within forums.
-FR-16. A User shall be able to create and access online-based services/events (e.g., a virtual cooking class) organized within the community forums.
-FR-17. The System shall automatically send notifications to a User when someone interacts with their post or messages them.
-FR-18. A User shall be able to "favorite" Offers or Needs they are interested in for easy retrieval.
-FR-19. The System shall require a User to verify their identity via email or phone during the sign-up process.
-FR-20. The Receiver shall be required to rate the Provider based on service-type-specific categories after mutual confirmation of completion.
-FR-21. A User shall be able to view their own (and other users') TimeBank balance, contributions, and tags used on the User Profile, with the restriction that no reputation score or overall rating is displayed.
-3.1.5. Admin Panel & Community Oversight
-FR-22. A User shall be able to post warnings against other users for inappropriate behavior, which will be visible to Admins, but shall not be able to directly block or report them.
-FR-23. A User shall be required to digitally acknowledge and sign on to system warnings detailing the community guidelines for behavior.
-FR-24. An Admin shall be able to view all active and completed posts (Offers/Needs) via the Admin Panel to track the overall state of exchanges and activity.
-FR-25. An Admin shall be able to access and view reports via the Admin Panel on key community metrics, including total exchanges, active users, and most-used tags.
-FR-26. An Admin shall be able to view the global TimeBank transaction history across the entire system.
-FR-27. An Admin shall be able to view the global TimeBank transaction history across the entire system.
-FR-28. An Admin shall be able to remove or hide posts that violate the stated community guidelines.
-FR-29. A rating system shall exist for both general and category-specific topics.
-FR-30. The system may include a super admin for escalated issues.
+* FR-1. The System shall display an interactive Service Map showing all active Offers and Needs to all users.
+* FR-2. A User shall be able to create a new post (Offer/Need) that includes a title, description, at least one tag, estimated duration (in hours), and a user-defined location/region.
+* FR-3. A User shall be able to edit, update, and delete only their own posts.
+* FR-4. A User shall be able to use a private, one-to-one chat interface to view message/negotiation history with another user.
+* FR-5. A User shall be able to utilize a negotiation mechanism (e.g., a time-boxed deal proposal) to formalize an exchange agreement with another user.
+* FR-6. A User shall be able to choose to display their profile anonymously to other Standard Users.
+* 3.1.2. Semantic Tags
+* FR-7. The System shall require a User to include at least one semantic tag (e.g., tutoring, cooking) when creating a post.
+* FR-8.A User shall be able to view semantic tags displayed as filterable elements in the search interface and on the Service Map.
+* 3.1.3. TimeBank System
+* FR-9. Both the Provider and the Receiver shall be able to approve a service as completed via a confirmation system to trigger the TimeBank transaction.
+* FR-10. The System shall automatically assign and track each User's TimeBank balance, measured in hours.
+* FR-11. The System shall automatically credit each new User with an initial TimeBank balance of 3 hours upon successful sign-up.
+* FR-12. The System shall automatically update the TimeBank balance by subtracting hours from the Receiver and adding the same hours to the Provider upon mutual confirmation of service completion (FR-9).
+* FR-13. A User shall be able to view their complete transaction history, showing all earned and spent TimeBank hours.
+* 3.1.4. Community Forums & User Profiles
+* FR-14. A User shall be able to access general discussion forums- to share ideas, stories, and organize collective activities.
+* FR-15. A User shall be able to post new topics, comment on posts, reply to comments, and "like" forum messages within forums.
+* FR-16. A User shall be able to create and access online-based services/events (e.g., a virtual cooking class) organized within the community forums.
+* FR-17. The System shall automatically send notifications to a User when someone interacts with their post or messages them.
+* FR-18. A User shall be able to "favorite" Offers or Needs they are interested in for easy retrieval.
+* FR-19. The System shall require a User to verify their identity via email or phone during the sign-up process.
+* FR-20. The Receiver shall be required to rate the Provider based on service-type-specific categories after mutual confirmation of completion.
+* FR-21. A User shall be able to view their own (and other users') TimeBank balance, contributions, and tags used on the User Profile, with the restriction that no reputation score or overall rating is displayed.
+* 3.1.5. Admin Panel & Community Oversight
+* FR-22. A User shall be able to post warnings against other users for inappropriate behavior, which will be visible to Admins, but shall not be able to directly block or report them.
+* FR-23. A User shall be required to digitally acknowledge and sign on to system warnings detailing the community guidelines for behavior.
+* FR-24. An Admin shall be able to view all active and completed posts (Offers/Needs) via the Admin Panel to track the overall state of exchanges and activity.
+* FR-25. An Admin shall be able to access and view reports via the Admin Panel on key community metrics, including total exchanges, active users, and most-used tags.
+* FR-26. An Admin shall be able to view the global TimeBank transaction history across the entire system.
+* FR-27. An Admin shall be able to view the global TimeBank transaction history across the entire system.
+* FR-28. An Admin shall be able to remove or hide posts that violate the stated community guidelines.
+* FR-29. A rating system shall exist for both general and category-specific topics.
+* FR-30. The system may include a super admin for escalated issues.
 ### 3.3 Nonfunctional Requirements
 ### 3.3 External Interface Requirements
 #### 3.2.1 User Interfaces
