@@ -149,7 +149,7 @@ Post <-> Tag (many-to-many)
 ### 3.5 Design Constraints
 Programming Language: Backend language is Python (Django)
 User Interface Framework: React with TailwindCss or Material UI
----
+
 ## 4. Appendices
 ### 4.1 Glossary
 Admin Panel: Dashboard for moderators to oversee posts, users, and reports.
