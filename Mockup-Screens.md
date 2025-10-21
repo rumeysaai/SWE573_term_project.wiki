@@ -6,6 +6,10 @@
 Offers and Needs are separated to two tabs 
 <img width="756" height="614" alt="Ekran Resmi 2025-10-21 19 18 25" src="https://github.com/user-attachments/assets/f6bfc1d7-bd3d-44b6-8583-f516827b56a8" />
 
+## Offer & Need Detail
+<img width="1176" height="717" alt="Ekran Resmi 2025-10-21 19 40 07" src="https://github.com/user-attachments/assets/c511e6aa-a00a-4f45-a80b-d83b4951bd36" />
+<img width="1134" height="707" alt="Ekran Resmi 2025-10-21 19 40 31" src="https://github.com/user-attachments/assets/3ac33aac-c64e-43c3-81c8-027e2af1c53d" />
+
 
 ## Create New Post
 * v1
@@ -50,5 +54,6 @@ Duration, Event Frequency, Participant Count parts are included
 * v2 Personal information part are included in sign up page
 <img width="512" height="505" alt="Ekran Resmi 2025-10-21 19 31 03" src="https://github.com/user-attachments/assets/7ad6d1b7-6abe-4b9a-ad55-1486ffff587c" />
 <img width="334" height="672" alt="Ekran Resmi 2025-10-21 19 31 39" src="https://github.com/user-attachments/assets/8bacf3f3-14f7-43b3-ac69-63bddea6bc25" />
+
 
 
