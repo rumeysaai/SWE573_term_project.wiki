@@ -1,8 +1,16 @@
 ## Home Page & Map View
+> v1
 <img width="768" height="792" alt="Ekran Resmi 2025-10-14 13 57 27" src="https://github.com/user-attachments/assets/6380b2a4-76d8-4d2a-b746-c22d78ca9c90" />
+> v2 
+<img width="756" height="614" alt="Ekran Resmi 2025-10-21 19 18 25" src="https://github.com/user-attachments/assets/f6bfc1d7-bd3d-44b6-8583-f516827b56a8" />
+
 
 ## Create New Post
+> v1
 <img width="771" height="410" alt="Ekran Resmi 2025-10-14 13 58 21" src="https://github.com/user-attachments/assets/ff451506-5a50-4651-a90a-1809b67a1ec3" />
+> v2
+<img width="462" height="575" alt="Ekran Resmi 2025-10-21 19 20 17" src="https://github.com/user-attachments/assets/765d28a7-6824-4081-8431-68d904e0dcaf" />
+
 
 ## Chat View
 <img width="769" height="595" alt="Ekran Resmi 2025-10-14 13 59 46" src="https://github.com/user-attachments/assets/ad616dc0-5d1d-45e1-b712-5baf37ddf6e8" />
