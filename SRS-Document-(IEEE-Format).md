@@ -99,8 +99,11 @@ A User shall be able to edit, update, and delete only their own posts.
 * TS-1. Both the Provider and the Receiver shall be able to approve a service as completed via a confirmation system to trigger the TimeBank transaction.
 * TS-2. The system shall process TimeBank transactions only in one-hour units and shall not allow fractional usages such as half-hour transactions.
 * TS-3. The System shall automatically credit each new User with an initial TimeBank balance of 3 hours upon successful sign-up.
-* TS-4. The System shall automatically update the TimeBank balance by subtracting hours from the Receiver and adding the same hours to the Provider upon mutual confirmation of service completion (FR-9).
+* TS-4. The System shall automatically update the TimeBank balance by subtracting hours from the Receiver and adding the same hours to the Provider upon mutual confirmation of service completion.
 * TS-5. A User shall be able to view their complete transaction history, showing all earned and spent TimeBank hours.
+* TS-6. The system shall automatically add the credit amount corresponding to the service duration to the service provider’s TimeBank balance when the completion of a provided service (e.g., dog walking) is mutually confirmed by both parties.
+* TS-7. The system shall immediately deduct the corresponding credit amount from the service recipient’s balance and reserve it as “Pending Credit” when a service request is accepted, and upon confirmation of service completion, shall mark this amount as officially spent and transfer it to the service provider.
+* TS-8. The system shall not allow to users have less than 0 hours and more than 10 hours TimeBank balance. The given and receiving flow should be balanced.
 
 **Community Forums**
 * CF-1. A User shall be able to access general discussion forums- to share ideas, stories, and organize collective activities.
