@@ -1,4 +1,4 @@
-##  **User Stories**
+# **User Stories**
 
 **Ozan** is a medical doctor I personally visit. On The Hive, however, he goes beyond his professional identity and offers holistic wellness experiences like "Singing Bowls Session" and "Vagus Nerve relaxation"
 
@@ -14,7 +14,7 @@
 
 <img width="577" height="329" alt="Ekran Resmi 2025-12-18 23 42 50" src="https://github.com/user-attachments/assets/1af3c0fc-fc5f-4905-8bfc-f6b5cf70e9c3" />
 
-**## UAT Scenarios**
+# UAT Scenarios
 
 ## **UAT Scenario 1: Non-Professional Service Offering and Appointment Scheduling (Ozan & Eda)**
 
@@ -78,67 +78,67 @@ Eda’s review and ratings shall be visible on Erhan’s profile page.
 Erhan’s “Work Quality” and “Friendliness” averages shall be recalculated to include the new rating.
 References to “pickles” and “fermentation” in the comment shall demonstrate a meaningful and consistent interaction aligned with Eda’s personal interests.
 
-## Home Page & Map View
+# Mockup Scenarios
+
+### Home Page & Map View
 
 <img width="1445" height="824" alt="home" src="https://github.com/user-attachments/assets/e7c98bb2-43d1-4758-999e-ef344b98d7ba" />
 
 
-## Offer / Need Preview & Detail
+### Offer / Need Preview & Detail
 
 <img width="1231" height="743" alt="post-preview" src="https://github.com/user-attachments/assets/66f58a6a-5708-4f89-a7e4-3b4e3b3ea383" />
 <img width="1455" height="835" alt="proposal-creating" src="https://github.com/user-attachments/assets/1426af37-b46f-4581-b3b7-2bc8323f9e10" />
 
 
-## Create New Post
+### Create New Post
 
 <img width="1230" height="746" alt="create-post" src="https://github.com/user-attachments/assets/f70b21eb-464d-4df2-8e85-acb0d1d2b92f" />
 
-## Proposal Create & View & Accept Page
+### Proposal Create & View & Accept Page
 
 <img width="1455" height="835" alt="proposal-creating" src="https://github.com/user-attachments/assets/c51ec015-3eef-4681-9882-d1ef1c1649a2" />
 <img width="1440" height="833" alt="proposal-review" src="https://github.com/user-attachments/assets/ca731354-6a98-4b92-bede-1d64e61cc182" />
 <img width="1456" height="834" alt="proposal-review2" src="https://github.com/user-attachments/assets/e736fd7f-13ee-477b-a0ec-159555e08b6f" />
 <img width="1448" height="834" alt="accepted-proposal" src="https://github.com/user-attachments/assets/9e22917f-a813-4be0-8ed2-e44e04065d1e" />
 
-
-## Chat View
+### Chat View
 
 <img width="1455" height="828" alt="chat" src="https://github.com/user-attachments/assets/e7ee22d6-dc6e-44bf-9fca-de307e8762b1" />
 
 
-## User Profile View
+### User Profile View
 
 <img width="1451" height="826" alt="profile-review" src="https://github.com/user-attachments/assets/a92b2059-6e57-40c2-9325-486aa2cb0a5b" />
 <img width="1450" height="830" alt="myprofile" src="https://github.com/user-attachments/assets/205a7f07-e60a-42bd-b700-ad95e51a267e" />
 
-## Notification
+### Notification
 
 <img width="366" height="277" alt="notification" src="https://github.com/user-attachments/assets/e08d34fb-cdf9-4d69-8c50-834682530492" />
 <img width="1469" height="834" alt="proposal-notification" src="https://github.com/user-attachments/assets/91be65b1-e07e-4931-b21d-2aa5f5131afc" />
 
-
-## Community Forums
+### Community Forums
 
 <img width="1452" height="833" alt="forums" src="https://github.com/user-attachments/assets/cfaa863f-81cc-49f2-b1cd-11840f3a611d" />
 <img width="1452" height="828" alt="forum-topic" src="https://github.com/user-attachments/assets/eadc234f-9a23-4ebc-84f5-60ed050f1600" />
 
-## Approvals
+### Approvals
 
 <img width="1357" height="751" alt="approval" src="https://github.com/user-attachments/assets/b8331a40-e60f-473e-ba22-eefa83753435" />
 <img width="1353" height="746" alt="approvals" src="https://github.com/user-attachments/assets/002f5c50-1bfb-4eb3-90f6-2c44e5a98c8a" />
 
 
-## Admin Panel
+### Admin Panel
 
 <img width="1221" height="739" alt="adminpanel" src="https://github.com/user-attachments/assets/229e29fd-e650-4c6a-b2e4-29312c46f823" />
 
 
-## Log in & Sign up Page
+### Log in & Sign up Page
 
 <img width="512" height="505" alt="Ekran Resmi 2025-10-21 19 31 03" src="https://github.com/user-attachments/assets/7ad6d1b7-6abe-4b9a-ad55-1486ffff587c" />
 <img width="334" height="672" alt="Ekran Resmi 2025-10-21 19 31 39" src="https://github.com/user-attachments/assets/8bacf3f3-14f7-43b3-ac69-63bddea6bc25" />
 
-## TimeBank Transaction History
+### TimeBank Transaction History
 
 <img width="1466" height="834" alt="timebank-history" src="https://github.com/user-attachments/assets/c1875ddb-1dc1-465b-87a9-f15d446bce5a" />
 
