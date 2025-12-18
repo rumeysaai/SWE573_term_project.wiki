@@ -124,59 +124,62 @@ A User shall be able to edit, update, and delete only their own posts.
 ### 3.3 Nonfunctional Requirements
 ### 3.3 External Interface Requirements
 #### 3.2.1 User Interfaces
-Main Screens:
-Welcome page (route: "/")
-Login page (route: "/login")
-Signup page (route: "/register")
-Home Map View page (route: "/home")
-Create/Edit Post page (route: "/post/new" & "/post/edit/:id")
-Post Details page (route: "/post-details/:postId")
-Negotiation/Service Request page (route: "/negotiate/:postId")
-Chat page (route: "/chat")
-Created Proposal view page (route: "/proposal-review/:proposalId")
-Approval page (route: "/approval/:proposalId?")
-Review page (route: "/review/:proposalId")
-User Profile page (route: "/profile/:username")
-My Profile page (route: "/my-profile")
-Community Forum page (route: "/forums")
-Admin Dashboard page (route: "admin-panel")
+**Main Screens:**
+* Welcome page (route: "/")
+* Login page (route: "/login")
+* Signup page (route: "/register")
+* Home Map View page (route: "/home")
+* Create/Edit Post page (route: "/post/new" & "/post/edit/:id")
+* Post Details page (route: "/post-details/:postId")
+* Negotiation/Service Request page (route: "/negotiate/:postId")
+* Chat page (route: "/chat")
+* Created Proposal view page (route: "/proposal-review/:proposalId")
+* Approval page (route: "/approval/:proposalId?")
+* Review page (route: "/review/:proposalId")
+* User Profile page (route: "/profile/:username")
+* My Profile page (route: "/my-profile")
+* Community Forum page (route: "/forums")
+* Admin Dashboard page (route: "admin-panel")
 
 #### 3.2.3 Software Interfaces
-React.js front-end
-Python-based RESTful API
-OpenStreetMap API for geolocation
-PostgreSQL for data storage
-#### 3.2.4 Communication Interfaces
-[Protocols, ports, data formats, or network requirements.]
+* React.js front-end
+* Python-based RESTful API
+* OpenStreetMap API for geolocation
+* PostgreSQL for data storage
+
 ### 3.3 Non-Functional Requirements
 | Category | Requirement |
 |-----------|--------------|
-| Performance | [Example: System should handle 100 concurrent users.] |
-| Security | [Example: All communication must use HTTPS.] |
-| Usability | [Example: Interface must be accessible (WCAG 2.1 AA).] |
-| Reliability | [Example: System uptime ≥ 99 %.] |
-| Maintainability | [Example: Code shall be modular and documented.] |
-| Portability | [Example: Should run on Windows, Linux, and macOS.] |
+| Performance | **API Response Time**: In the production environment, API endpoints (e.g., post listings) shall respond to users in under one second under standard load. **Data Polling Frequency**: To remain up to date without overloading the server, the system shall adhere to the following polling intervals. Incoming proposals: every 60 seconds. Messages: every 20 seconds. Balance updates: every 30 seconds. **Loading Indicators**: During asynchronous data fetching operations, visual feedback indicating that the process is ongoing (e.g., LoadingSpinner) shall be provided to the user. |
+| Security | The system shall ensure strong security by enforcing authenticated and authorized access, CSRF protection, atomic and non-negative TimeBank balance transfers, and restricted access to protected routes for unauthenticated users. |
+| Usability | **Responsive Design**: The application interface shall be responsive across different screen sizes (mobile, tablet, desktop) using Tailwind CSS (e.g., px-6, md:px-8, lg:px-12 classes). **User Feedback**: Operation successes (e.g., registration) and errors (e.g., login failures) shall be communicated to users through real-time notifications (Toast notifications / Sonner). |
+| Reliability | **Error Handling**: The frontend shall gracefully handle errors such as server connection issues or session-related timeouts (timeout – 5000ms) without causing the application to crash. **Data Consistency**: A “Chat” object shall be created only once between the same two users for a given post, enforced through a unique_together constraint. |
+| Maintainability | **Containerization**: To ensure consistency across development and deployment environments, the application shall be runnable using Docker and Docker Compose. Backend and frontend services shall operate in separate containers. **Modularity**: The backend (Django REST Framework) and frontend (React) shall follow a loosely coupled architecture and communicate with each other via REST APIs.|
+| Portability | The application shall run on Windows, Linux, and macOS. |
 ### 3.4 Database Requirements
 The database must support fast indexing and querying by location, semantic tags and created time
-Entities: User, Post, Tag, Message, Transaction, ForumPost, ForumComment, Rating
-Relationships: 
-User <-> Post (one-to-many)
-User <-> Transaction (one-to-many)
-Post <-> Tag (many-to-many)
+Entities: 
+* User, Profile, Post, Comments, Proposal, Job, Tag, Chat, Message, Transaction, ForumTopic, ForumComment, Review
+* [Entity Relationships](https://github.com/rumeysaai/SWE573_term_project/wiki/Data-Entity-Relationship)
 ### 3.5 Design Constraints
-Programming Language: Backend language is Python (Django)
-User Interface Framework: React with TailwindCss or Material UI
+* **Programming Language:** Backend language is Python (Django)
+* **User Interface Framework:** React with TailwindCss or Material UI
+* **Deployment:** The application must be containerized in Docker and run in deployed environment
+* **Version Control:** Source code must be in git repository
 
 ## 4. Appendices
 ### 4.1 Glossary
-Admin Panel: Dashboard for moderators to oversee posts, users, and reports.
-Community Guidelines: Rules defining acceptable behavior.
-Offer / Need: User-created service posts displayed on the map.
-Semantic Tag: Keyword describing the nature of a service.
-TimeBank Hour: Virtual currency equal to one hour of service.
-Service Map: Interactive visual interface showing posts by location.
-Community Forum: Online discussion space for community collaboration.
+* **Admin Panel:** Dashboard for moderators to oversee posts, users, and reports.
+* **Community Guidelines:** Rules defining acceptable behavior.
+* **Offer / Need:** User-created service posts displayed on the map.
+* **Provider:** User who provides service to an Offer or provides service to a Need.
+* **Receiver:** User who receives the service that provider gives.
+* **Handshake/Negotiation:** A negotiation between provider and receiver.
+* **Proposal:** A requested service that provider accepts or rejects. 
+* **Job:** Tracks a proposal status for TimeBank transactions.
+* **Semantic Tag:** Keyword describing the nature of a service.
+* **TimeBank Hour:** Virtual currency equal to one hour of service.
+* **Service Map:** Interactive visual interface showing posts by location.
+* **Community Forum:** Online discussion space for community collaboration.
 ### 4.2 Supporting Information
  [Mockup Screens](https://github.com/rumeysaai/SWE573-Term-Project/wiki/Mockup-Screens)
-
