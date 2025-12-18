@@ -16,8 +16,7 @@
 
 # UAT Scenarios
 
-## UAT Scenario 1
-**Non-Professional Service Offering and Appointment Scheduling (Ozan & Eda)**
+## Non-Professional Service Offering and Appointment Scheduling
 
 This scenario tests Ozan, who is a doctor in his professional life, offering his hobby-based service “Singing Bowls” therapy on the platform, and Eda benefiting from this service.
 
@@ -36,8 +35,7 @@ Eda is a registered user and is looking for activities to relieve stress.
 * Upon completion, credits shall be deducted from Eda’s balance and added to Ozan’s balance (since Ozan is the service provider).
 * The system shall allow Ozan to provide a service in a different category (Wellness) without issues, despite being a doctor by profession.
 
-## UAT Scenario 2 
-**Support Request Due to Physical Limitation and Location-Based Posting (Erhan & Community)**
+## Support Request Due to Physical Limitation and Location-Based Posting
 
 This scenario tests Erhan requesting help from the community for physical work in his vineyard and the fulfillment of this need. Location information (Tekirdağ) is critical.
 
@@ -59,8 +57,7 @@ The post shall be listed as a “Need” and be visually distinguished using a d
 For this “Need” type transaction, the user who created the post (Erhan) shall pay the credits upon completion, and his balance shall decrease.
 The description of Erhan’s physical limitation shall be clearly visible in the post details.
 
-## UAT Scenario 3 
-**Skill-Sharing Workshop and Trust Building (Eda & Erhan)**
+## Skill-Sharing Workshop and Trust Building
 
 This scenario tests Eda’s participation in a workshop organized by Erhan and the post-experience “Review” system.
 
