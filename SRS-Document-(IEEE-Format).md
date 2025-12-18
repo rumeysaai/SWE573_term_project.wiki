@@ -73,69 +73,78 @@ Integration with map services such as OpenStreetMap or Google Maps
 ## 3. Specific Requirements
 ### 3.1 Functional Requirements
 
-User Management
+**User Management**
 * UM-1. The system shall allow account creation and register using valid email address.
 * UM-2. The system shall allow registered users to view and edit their personal information on their profile pages such as name, email, location, biography, interested tags.
 * UM-3. The system shall give 3 hours TimeBank credit for every new registered user.
 * UM-4. The system shall allow users to view their TimeBank transactions.
+* UM-5. A User shall be able to view other user's contributions, and tags used on the User Profile, rated service points.
 
-Service Map
+**Service Map**
 * SM-1. The system shall display an interactive Service Map showing all active Offers and Needs to all registered users.
 * SM-2. The system shall allow filtering posts by given location, tag, service name or post owners username
 * SM-3. The system shall display new created Offers or Needs on Service Map.
 
-Offers and Needs
+**Offers and Needs**
 * ON-1. A User shall be able to create a new post (Offer/Need) that includes a title, description, at least one tag, estimated duration (in hours), and a user-defined location/region.
 A User shall be able to edit, update, and delete only their own posts.
-* ON-4. A User shall be able to use a private, one-to-one chat interface to view message/negotiation history with another user.
-* ON-5. A User shall be able to utilize a negotiation mechanism (e.g., a time-boxed deal proposal) to formalize an exchange agreement with another user.
+* ON-2. A User shall be able to use a private, one-to-one chat interface to view message/negotiation history with another user.
+* ON-3. A User shall be able to utilize a negotiation mechanism (e.g., a time-boxed deal proposal) to formalize an exchange agreement with another user.
 
-* 3.1.2. Semantic Tags
-* ST-7. The System shall require a User to include at least one semantic tag (e.g., tutoring, cooking) when creating a post.
-* ST-8.A User shall be able to view semantic tags displayed as filterable elements in the search interface and on the Service Map.
+**Semantic Tags**
+* ST-1. The System shall require a User to include at least one semantic tag from WikiData API's (e.g., tutoring, cooking) when creating a post.
+* ST-2.A User shall be able to view semantic tags displayed as filterable elements in the search interface and on the Service Map.
 
-* 3.1.3. TimeBank System
-* TS-9. Both the Provider and the Receiver shall be able to approve a service as completed via a confirmation system to trigger the TimeBank transaction.
-* TS-10. The System shall automatically assign and track each User's TimeBank balance, measured in hours.
-* TS-11. The System shall automatically credit each new User with an initial TimeBank balance of 3 hours upon successful sign-up.
-* TS-12. The System shall automatically update the TimeBank balance by subtracting hours from the Receiver and adding the same hours to the Provider upon mutual confirmation of service completion (FR-9).
-* TS-13. A User shall be able to view their complete transaction history, showing all earned and spent TimeBank hours.
-* 3.1.4. Community Forums & User Profiles
-* TS-14. A User shall be able to access general discussion forums- to share ideas, stories, and organize collective activities.
-* TS-15. A User shall be able to post new topics, comment on posts, reply to comments, and "like" forum messages within forums.
-* TS-16. A User shall be able to create and access online-based services/events (e.g., a virtual cooking class) organized within the community forums.
-* TS-17. The System shall automatically send notifications to a User when someone interacts with their post or messages them.
-* TS-18. A User shall be able to "favorite" Offers or Needs they are interested in for easy retrieval.
-* TS-19. The System shall require a User to verify their identity via email or phone during the sign-up process.
-* TS-20. The Receiver shall be required to rate the Provider based on service-type-specific categories after mutual confirmation of completion.
-* TS-21. A User shall be able to view their own (and other users') TimeBank balance, contributions, and tags used on the User Profile, with the restriction that no reputation score or overall rating is displayed.
-* 3.1.5. Admin Panel & Community Oversight
-* FR-22. A User shall be able to post warnings against other users for inappropriate behavior, which will be visible to Admins, but shall not be able to directly block or report them.
-* FR-23. A User shall be required to digitally acknowledge and sign on to system warnings detailing the community guidelines for behavior.
-* FR-24. An Admin shall be able to view all active and completed posts (Offers/Needs) via the Admin Panel to track the overall state of exchanges and activity.
-* FR-25. An Admin shall be able to access and view reports via the Admin Panel on key community metrics, including total exchanges, active users, and most-used tags.
-* FR-26. An Admin shall be able to view the global TimeBank transaction history across the entire system.
-* FR-27. An Admin shall be able to view the global TimeBank transaction history across the entire system.
-* FR-28. An Admin shall be able to remove or hide posts that violate the stated community guidelines.
-* FR-29. A rating system shall exist for both general and category-specific topics.
-* FR-30. The system may include a super admin for escalated issues.
+**TimeBank System**
+* TS-1. Both the Provider and the Receiver shall be able to approve a service as completed via a confirmation system to trigger the TimeBank transaction.
+* TS-2. The system shall process TimeBank transactions only in one-hour units and shall not allow fractional usages such as half-hour transactions.
+* TS-3. The System shall automatically credit each new User with an initial TimeBank balance of 3 hours upon successful sign-up.
+* TS-4. The System shall automatically update the TimeBank balance by subtracting hours from the Receiver and adding the same hours to the Provider upon mutual confirmation of service completion (FR-9).
+* TS-5. A User shall be able to view their complete transaction history, showing all earned and spent TimeBank hours.
+
+**Community Forums**
+* CF-1. A User shall be able to access general discussion forums- to share ideas, stories, and organize collective activities.
+* CF-2. A User shall be able to post new topics, comment on posts, reply to comments, and "like" forum messages within forums.
+* CF-3. A User shall be able to create and access online-based services/events (e.g., a virtual cooking class) organized within the community forums.
+* CF-4. The System shall automatically send notifications to a User when someone interacts with their post or messages them.
+* CF-5. The System shall require a User to verify their identity via email or phone during the sign-up process.
+* CF-6. The Receiver shall be required to rate the Provider based on service-type-specific categories after mutual confirmation of completion.
+* CF-7. 
+
+**Admin Dashboard & Community Oversight**
+* AD-1. A User shall be able to post warnings against other users for inappropriate behavior, which will be visible to Admins, but shall not be able to directly block or report them.
+* AD-2. A User shall be required to digitally acknowledge and sign on to system warnings detailing the community guidelines for behavior.
+* AD-3. An Admin shall be able to view all active and completed posts (Offers/Needs) via the Admin Panel to track the overall state of exchanges and activity.
+* AD-4. An Admin shall be able to access and view reports via the Admin Panel on key community metrics, including total exchanges, active users, and most-used tags.
+* AD-5. An Admin shall be able to view the global TimeBank transaction history across the entire system.
+* AD-6. An Admin shall be able to remove or hide posts that violate the stated community guidelines.
+* AD-7. A rating system shall exist for both general and category-specific topics.
+* AD-8. The system may include a super admin for escalated issues.
+
 ### 3.3 Nonfunctional Requirements
 ### 3.3 External Interface Requirements
 #### 3.2.1 User Interfaces
 Main Screens:
-Home / Map View (shows offers & needs)
-Create/Edit Post Form
-Chat/Negotiation Interface
-User Profile
-Forum Page
-Admin Panel Dashboard
+Welcome page (route: "/")
+Login page (route: "/login")
+Signup page (route: "/register")
+Home Map View page (route: "/home")
+Create/Edit Post page (route: "/post/new" & "/post/edit/:id")
+Post Details page (route: "/post-details/:postId")
+Negotiation/Service Request page (route: "/negotiate/:postId")
+Chat page (route: "/chat")
+Created Proposal view page (route: "/proposal-review/:proposalId")
+Approval page (route: "/approval/:proposalId?")
+Review page (route: "/review/:proposalId")
+User Profile page (route: "/profile/:username")
+My Profile page (route: "/my-profile")
+Community Forum page (route: "/forums")
+Admin Dashboard page (route: "admin-panel")
 
-#### 3.2.2 Hardware Interfaces
-[Describe any hardware components and interfaces.]
 #### 3.2.3 Software Interfaces
 React.js front-end
 Python-based RESTful API
-OpenStreetMap or Google Maps API for geolocation
+OpenStreetMap API for geolocation
 PostgreSQL for data storage
 #### 3.2.4 Communication Interfaces
 [Protocols, ports, data formats, or network requirements.]
