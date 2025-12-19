@@ -53,9 +53,9 @@ Description: “Due to a lower back condition, I cannot lift heavy items and nee
 5. Erhan accepts the proposal. After the work is completed, Erhan confirms completion.
 
 **Expected Results:**
-The post shall be listed as a “Need” and be visually distinguished using a different color or icon.
-For this “Need” type transaction, the user who created the post (Erhan) shall pay the credits upon completion, and his balance shall decrease.
-The description of Erhan’s physical limitation shall be clearly visible in the post details.
+* The post shall be listed as a “Need” and be visually distinguished using a different color or icon.
+* For this “Need” type transaction, the user who created the post (Erhan) shall pay the credits upon completion, and his balance shall decrease.
+* The description of Erhan’s physical limitation shall be clearly visible in the post details.
 
 ## Skill-Sharing Workshop and Trust Building
 
@@ -74,9 +74,9 @@ Comment: “The vineyard house in Tekirdağ was wonderful, and his knowledge of 
 4. Erhan navigates to his profile page (“My Profile”).
 
 **Expected Results:**
-Eda’s review and ratings shall be visible on Erhan’s profile page.
-Erhan’s “Work Quality” and “Friendliness” averages shall be recalculated to include the new rating.
-References to “pickles” and “fermentation” in the comment shall demonstrate a meaningful and consistent interaction aligned with Eda’s personal interests.
+* Eda’s review and ratings shall be visible on Erhan’s profile page.
+* Erhan’s “Work Quality” and “Friendliness” averages shall be recalculated to include the new rating.
+* References to “pickles” and “fermentation” in the comment shall demonstrate a meaningful and consistent interaction aligned with Eda’s personal interests.
 
 # Mockup Scenarios
 
