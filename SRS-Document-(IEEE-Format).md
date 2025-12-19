@@ -11,48 +11,62 @@ This document serves as a reference for developers, testers, designers, and stak
 ### 1.2 Scope
 The Hive is a virtual, open-source, community-oriented web application designed to facilitate the non-monetary exchange of services, fostering a culture of mutual support and creative contribution.
 The system's main objectives are:
-To provide an interactive Service Map for posting and discovering service "Offers" and "Needs."
-To implement a TimeBank system for fair, hour-based reciprocity.
-To host Community Forums for discussion and collective activity.
-To provide an Admin Panel for community oversight and safety.
-To create a user reputation score system with ratings.
+* To provide an interactive Service Map for posting and discovering service "Offers" and "Needs."
+* To implement a TimeBank system for fair, hour-based reciprocity.
+* To host Community Forums for discussion and collective activity.
+* To provide an Admin Panel for community oversight and safety.
+* To create a user reputation score system with ratings.
 The system will NOT include:
-Any direct or indirect monetary transactions.
-External payment gateway integration.
+* Any direct or indirect monetary transactions.
+* External payment gateway integration.
 ### 1.3 Definitions, Acronyms, and Abbreviations
-Offer: A service a user is willing to provide.
-Need: A service request posted by a user.
-TimeBank Hour: The unit of value in the platform; one hour of service exchange.
-Tag: A keyword describing the category of a post (e.g., tutoring, cooking).
-Admin: A user with administrative privileges for community oversight.
-User: Any registered community member participating in offers, needs or forums.
-Service Map: Interactive map displaying user offers and needs.
-Community Guidelines: Rules that define acceptable behavior within the platform.
+* **Service Map**: Interactive map displaying user offers and needs.
+* **Offer**: A service a user is willing to provide.
+* **Need**: A service request posted by a user.
+* **TimeBank Hour**: The unit of value in the platform; one hour of service exchange.
+* **Semantic Tag**: A keyword describing the category of a post (e.g., tutoring, cooking).
+* **Admin**: A user with administrative privileges for community oversight.
+* **User**: Any registered community member participating in offers, needs or forums.
+* **Provider**: User who offers a service.
+* **Receiver**: User who needs a service.
+* **Proposal**: A service request sent from receiver(if its an Offer) or provider(if its a Need).
+* **Handshake**: It occurs when the service provider and the service recipient reach mutual agreement on a proposal.
 ### 1.4 References
-IEEE Std 830-1998 – IEEE Recommended Practice for Software Requirements Specifications
-[List all documents, links, or standards referenced (e.g., IEEE 830, project proposal, APIs, research papers).]
+* IEEE Std 830-1998 – IEEE Recommended Practice for Software Requirements Specifications
+* Wikidata Action API Documentation: https://www.mediawiki.org/wiki/API:Action_API
+* Django REST Framework Documentation https://www.django-rest-framework.org/ 
+* Python Django Documentation: https://djangogirls.org/en/
+* PostgreSQL Documentation: https://www.postgresql.org/docs 
+* OpenStreetMap API: https://nominatim.openstreetmap.org/search 
+* Docker Compose Documentation: https://docs.docker.com/compose/ 
+* Deployment Documentation: https://docs.dokploy.com/docs/core/installation
+
 ### 1.5 Overview
 The remainder of this document is organized into two main sections: Overall Description (Section 2), which provides a high-level view of the product, its context, and its users, Specific Requirements (Section 3), which details the functional, external interface, and non-functional requirements necessary for system development and last section (Section 4) provides appendices, including a glossary and supporting visuals. 
 ## 2. Overall Description
 ### 2.1 Product Perspective
-The Hive is a standalone web application accessible via standard web browsers. It will operate as an independent platform with a focus on a responsive front-end design. It relies on third-party map services (e.g., OpenStreetMap) for the geographic representation of services.
+The Hive is a standalone web application accessible via standard web browsers. It will operate as an independent platform with a focus on a responsive front-end design. It relies on third-party map services (e.g., OpenStreetMap) for the geographic representation of services. 
 The system integrates:
-A React-based front-end for dynamic rendering and responsiveness
-A RESTful back-end API for managing users, posts, and TimeBank transactions
-A database indexed by tags and location for fast querying
-Integration with map services such as OpenStreetMap or Google Maps
+* A React-based front-end for dynamic rendering and responsiveness
+* A RESTful back-end API for managing users, posts, and TimeBank transactions
+* A database indexed by tags and location for fast querying
+* Integration with map services such as OpenStreetMap 
+
 ### 2.2 Product Functions
-* **Service Mapping & Exchange:** Managing offers and needs on the interactive map and allowing users to create posts, search by tags and filter the offers/needs. 
-* **Timebank Exchange Management:** Implementing the Timebank system to track and manage hour-based value exchange, balance and transactions
-* **Community/User Interaction:** Providing chat for one-to-one negotiation between users and community forums for collaboration and discussion.
-* **Oversight:** Monitoring community health from an admin panel.
-* **Authentication & Authorization:** Managing user sign-up, verification, login and access controls.
+* **Service Mapping**: Managing offers and needs on the interactive map and allowing users to create posts, search by tags and filter the offers/needs. 
+* **User Interaction**: Providing chat for one-to-one negotiation between users through messaging interface and post comments. 
+* **Timebank Exchange Management**: Implementing the Timebank system to track and manage hour-based value exchange, balance and transactions
+* **Community Interaction**: Providing community forums for collaboration and discussion.
+* **Oversight**: Monitoring community health from an admin panel.
+* **Authentication & Authorization**: Managing user sign-up, verification, login and access controls.
+* **Rating/Review System**: Allows users to rate each other after receiving or providing any service.
 ### 2.3 User Characteristics
 * **Guest**: Unregistered user who can not browse posts.
 * **User**: Registered user who offers and requests services. Users can create/edit posts, search/filter offers and needs, Chat with other users to negotiate, exchange TimeBank, create forum posts. 
 * **Admin**: Moderator who monitors the platform for safety and system health. Admins can view posts, transactions, and access admin panel
 * **Super Admin:** Higher level moderator with elevated privileges for managing system level issues (database, major technical support). Super admin can manage system issues.
 ### 2.4 Constraints
+**Design and Architecture Constraints**
 * The system must operate as a responsive web platform.
 * The frontend interface shall be built using React.
 * All data communication must use HTTPS.
@@ -63,12 +77,22 @@ Integration with map services such as OpenStreetMap or Google Maps
 * TimeBank system shall not allow users to donate or transfer credit hour to others.
 * Users must receive a service when they reach out to 10 TimeBank hours to encourage contribution.
 * Map integration depends on external APIs (OpenStreetMap).
+
+**Functional Constraints**
+* The system assigns 3 timebank hours to each newly registered user
+* Admins cannot block abusive profiles, instead, admin can hide posts or comments.
+* Users must receive a service when they reach out to 10 TimeBank hours to encourage contribution.
+* Both provider and receiver have to approve that service is completed to Timebank hours exchange.
+* Review system is implemented for building trust and creating the suitable connection for next handshakes.
+
 ### 2.5 Assumptions and Dependencies
 * **Assumption** Users voluntarily share approximate location.
 * **Assumption** Users are expected to behave appropriately up to Community Rules.
+* **Assumption** Valid email address is available for identity verification during sign up.
 * **Assumption** Admins will be active to observe safety of the platform.
 * **Dependency** The system depends on a third party APIs for the Service Map.
-* **Dependency** The system depends on the WikiData API for solution capable of searching by semantic tags.
+* **Dependency** The system depends on the WikiData API for a solution capable of searching by semantic tags.
+* **Dependency** The system depends on a deployed environment on dokploy servers.
 
 ## 3. Specific Requirements
 ### 3.1 Functional Requirements
@@ -105,14 +129,19 @@ A User shall be able to edit, update, and delete only their own posts.
 * TS-7. The system shall immediately deduct the corresponding credit amount from the service recipient’s balance and reserve it as “Pending Credit” when a service request is accepted, and upon confirmation of service completion, shall mark this amount as officially spent and transfer it to the service provider.
 * TS-8. The system shall not allow to users have less than 0 hours and more than 10 hours TimeBank balance. The given and receiving flow should be balanced.
 
+**Rating & Reviews**
+* RR-1. The system shall provide a review interface to both receiver and provider to rate the person who gives/receives service and leave comment, after a service is completed.
+* RR-2. The system shall display the ratings in the users’ profile page.
+RR-3. The system shall display users’ contributions on their profiles, including hours contributed, completed exchanges, and cancelled services along with the cancellation reason.
+* RR-4. The system shall award badges based on users’ rates.
+* RR-5. The system shall display badges on users’ profiles.
+
 **Community Forums**
 * CF-1. A User shall be able to access general discussion forums- to share ideas, stories, and organize collective activities.
 * CF-2. A User shall be able to post new topics, comment on posts, reply to comments, and "like" forum messages within forums.
 * CF-3. A User shall be able to create and access online-based services/events (e.g., a virtual cooking class) organized within the community forums.
 * CF-4. The System shall automatically send notifications to a User when someone interacts with their post or messages them.
 * CF-5. The System shall require a User to verify their identity via email or phone during the sign-up process.
-* CF-6. The Receiver shall be required to rate the Provider based on service-type-specific categories after mutual confirmation of completion.
-* CF-7. 
 
 **Admin Dashboard & Community Oversight**
 * AD-1. A User shall be able to post warnings against other users for inappropriate behavior, which will be visible to Admins, but shall not be able to directly block or report them.
@@ -124,8 +153,7 @@ A User shall be able to edit, update, and delete only their own posts.
 * AD-7. A rating system shall exist for both general and category-specific topics.
 * AD-8. The system may include a super admin for escalated issues.
 
-### 3.3 Nonfunctional Requirements
-### 3.3 External Interface Requirements
+### 3.2 External Interface Requirements
 #### 3.2.1 User Interfaces
 **Main Screens:**
 * Welcome page (route: "/")
@@ -149,6 +177,20 @@ A User shall be able to edit, update, and delete only their own posts.
 * Python-based RESTful API
 * OpenStreetMap API for geolocation
 * PostgreSQL for data storage
+
+#### 3.2.2 Hardware Interfaces
+The system shall be accessible on any device with internet access.
+#### 3.2.3 Software Interfaces
+* React.js front-end
+* Python-based RESTful API
+* OpenStreetMap API for geolocation
+* PostgreSQL for data storage
+* Containerization with Docker compose
+#### 3.2.4 Communication Interfaces
+* **Communication Protocols:** Data exchange between the client and the server is performed over HTTP/HTTPS using a RESTful architecture, while database connectivity is established through the standard PostgreSQL protocol.
+* **Network Ports:** The application uses port 80 (HTTP) for end-user access, port 8000 for internal API communication, and an isolated port 5432 for database access.
+* **Data Formats:** JSON is used as the primary format for inter-service data exchange, while image files are transmitted to the server encoded in Base64 format.
+* **Network Requirements and Security:** Private Docker bridge networks are used to ensure service security and isolation, and external access is controlled through CORS and CSRF policies.
 
 ### 3.3 Non-Functional Requirements
 | Category | Requirement |
