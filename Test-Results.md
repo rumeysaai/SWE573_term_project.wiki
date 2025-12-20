@@ -281,419 +281,8 @@
 * Ran 32 tests in 8.036s
 
 # Frontend Tests (Unit Tests & E2E Tests)
+## Unit Tests
 
-
-      at src/components/Header.jsx:44:15
-
-  console.log
-    is_staff: undefined
-
-      at src/components/Header.jsx:45:15
-
-  console.log
-    is_superuser: undefined
-
-      at src/components/Header.jsx:46:15
-
-  console.log
-    isAdmin calculated: undefined
-
-      at src/components/Header.jsx:47:15
-
-  console.log
-    User object: { success: 'CSRF cookie set' }
-
-      at src/components/Header.jsx:44:15
-
-  console.log
-    is_staff: undefined
-
-      at src/components/Header.jsx:45:15
-
-  console.log
-    is_superuser: undefined
-
-      at src/components/Header.jsx:46:15
-
-  console.log
-    isAdmin calculated: undefined
-
-      at src/components/Header.jsx:47:15
-
-  console.log
-    User object: { success: 'CSRF cookie set' }
-
-      at src/components/Header.jsx:44:15
-
-  console.log
-    is_staff: undefined
-
-      at src/components/Header.jsx:45:15
-
-  console.log
-    is_superuser: undefined
-
-      at src/components/Header.jsx:46:15
-
-  console.log
-    isAdmin calculated: undefined
-
-      at src/components/Header.jsx:47:15
-
-  console.log
-    User object: { success: 'CSRF cookie set' }
-
-      at src/components/Header.jsx:44:15
-
-  console.log
-    is_staff: undefined
-
-      at src/components/Header.jsx:45:15
-
-  console.log
-    is_superuser: undefined
-
-      at src/components/Header.jsx:46:15
-
-  console.log
-    isAdmin calculated: undefined
-
-      at src/components/Header.jsx:47:15
-
-  console.log
-    User object: { success: 'CSRF cookie set' }
-
-      at src/components/Header.jsx:44:15
-
-  console.log
-    is_staff: undefined
-
-      at src/components/Header.jsx:45:15
-
-  console.log
-    is_superuser: undefined
-
-      at src/components/Header.jsx:46:15
-
-  console.log
-    isAdmin calculated: undefined
-
-      at src/components/Header.jsx:47:15
-
-  console.log
-    User object: { success: 'CSRF cookie set' }
-
-      at src/components/Header.jsx:44:15
-
-  console.log
-    is_staff: undefined
-
-      at src/components/Header.jsx:45:15
-
-  console.log
-    is_superuser: undefined
-
-      at src/components/Header.jsx:46:15
-
-  console.log
-    isAdmin calculated: undefined
-
-      at src/components/Header.jsx:47:15
-
-  console.log
-    User object: { success: 'CSRF cookie set' }
-
-      at src/components/Header.jsx:44:15
-
-  console.log
-    is_staff: undefined
-
-      at src/components/Header.jsx:45:15
-
-  console.log
-    is_superuser: undefined
-
-      at src/components/Header.jsx:46:15
-
-  console.log
-    isAdmin calculated: undefined
-
-      at src/components/Header.jsx:47:15
-
-  console.log
-    User object: { success: 'CSRF cookie set' }
-
-      at src/components/Header.jsx:44:15
-
-  console.log
-    is_staff: undefined
-
-      at src/components/Header.jsx:45:15
-
-  console.log
-    is_superuser: undefined
-
-      at src/components/Header.jsx:46:15
-
-  console.log
-    isAdmin calculated: undefined
-
-      at src/components/Header.jsx:47:15
-
-  console.log
-    User object: { success: 'CSRF cookie set' }
-
-      at src/components/Header.jsx:44:15
-
-  console.log
-    is_staff: undefined
-
-      at src/components/Header.jsx:45:15
-
-  console.log
-    is_superuser: undefined
-
-      at src/components/Header.jsx:46:15
-
-  console.log
-    isAdmin calculated: undefined
-
-      at src/components/Header.jsx:47:15
-
-  console.log
-    User object: { success: 'CSRF cookie set' }
-
-      at src/components/Header.jsx:44:15
-
-  console.log
-    is_staff: undefined
-
-      at src/components/Header.jsx:45:15
-
-  console.log
-    is_superuser: undefined
-
-      at src/components/Header.jsx:46:15
-
-  console.log
-    isAdmin calculated: undefined
-
-      at src/components/Header.jsx:47:15
-
-  console.log
-    User object: { success: 'CSRF cookie set' }
-
-      at src/components/Header.jsx:44:15
-
-  console.log
-    is_staff: undefined
-
-      at src/components/Header.jsx:45:15
-
-  console.log
-    is_superuser: undefined
-
-      at src/components/Header.jsx:46:15
-
-  console.log
-    isAdmin calculated: undefined
-
-      at src/components/Header.jsx:47:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    TagSelector: Loaded 0 tags as default options
-
-      at loadAllTags (src/components/TagSelector.jsx:32:19)
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    TagSelector: Loaded 0 tags as default options
-
-      at loadAllTags (src/components/TagSelector.jsx:32:19)
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.error
-    TagSelector: Error loading all tags: Error: Network error
-        at Object.<anonymous> (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/unit_test/App.test.jsx:97:38)
-        at Promise.then.completed (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/node_modules/jest-circus/build/utils.js:391:28)
-        at new Promise (<anonymous>)
-        at callAsyncCircusFn (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/node_modules/jest-circus/build/utils.js:316:10)
-        at _callCircusTest (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/node_modules/jest-circus/build/run.js:218:40)
-        at _runTest (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/node_modules/jest-circus/build/run.js:155:3)
-        at _runTestsForDescribeBlock (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/node_modules/jest-circus/build/run.js:66:9)
-        at _runTestsForDescribeBlock (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/node_modules/jest-circus/build/run.js:60:9)
-        at run (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/node_modules/jest-circus/build/run.js:25:3)
-        at runAndTransformResultsToJestFormat (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:170:21)
-        at jestAdapter (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:82:19)
-        at runTestInternal (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/node_modules/jest-runner/build/runTest.js:389:16)
-        at runTest (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/node_modules/jest-runner/build/runTest.js:475:34)
-        at Object.worker (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/node_modules/jest-runner/build/testWorker.js:133:12)
-
-      32 |           console.log('TagSelector: Loaded', formattedTags.length, 'tags as default options');
-      33 |         } catch (error) {
-    > 34 |           console.error('TagSelector: Error loading all tags:', error);
-         |                   ^
-      35 |         }
-      36 |       };
-      37 |       loadAllTags();
-
-      at loadAllTags (src/components/TagSelector.jsx:34:19)
-
-  console.log
-    TagSelector: Loaded 0 tags as default options
-
-      at loadAllTags (src/components/TagSelector.jsx:32:19)
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    TagSelector: Loaded 0 tags as default options
-
-      at loadAllTags (src/components/TagSelector.jsx:32:19)
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    Unread message count: 0
-
-      at src/components/Header.jsx:135:15
-
-  console.log
-    MyProfile: Backend response: {
-      interested_tags_from_backend: [],
-      interested_tags_type: 'object',
-      is_array: true,
-      length: 0,
-      review_averages: null,
-      review_averages_from_backend: undefined,
-      profile_data: undefined
-    }
-
-      at fetchProfile (src/pages/MyProfile.jsx:240:17)
-
-  console.log
-    MyProfile: No interested_tags or empty array
-
-      at fetchProfile (src/pages/MyProfile.jsx:322:19)
-
-  console.log
-    MyProfile: Setting aboutMeData with 0 tags
-
-      at fetchProfile (src/pages/MyProfile.jsx:325:17)
-
-  console.log
-    MyProfile: aboutMeData set, should see tags in About Me section
-
-      at fetchProfile (src/pages/MyProfile.jsx:327:17)
 
  PASS  src/test/unit_test/App.test.jsx (9.499 s)
   App Component
@@ -1283,5 +872,983 @@ Tests:       12 failed, 21 passed, 33 total
 Snapshots:   0 total
 Time:        13.984 s
 Ran all test suites matching /test\/unit_test/i.
-(base) rumeysaakgunileri@192 frontend % 
 
+## E2E Tests
+
+* [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@40',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@40',
+*       _title: 'Wait for navigation',
+*       _parentStep: undefined,
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224800913,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/auth.spec.js:110:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* [chromium] › src/test/e2e/chat.spec.js:22:3 › Chat › should navigate to chat page when authenticated
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/chat.spec.js:8:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@41',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@41',
+*       _title: 'Wait for navigation',
+*       _parentStep: [TestStepInfoImpl],
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224807800,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/chat.spec.js:8:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* [chromium] › src/test/e2e/chat.spec.js:34:3 › Chat › should display chat list when authenticated
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/chat.spec.js:8:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@50',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@50',
+*       _title: 'Wait for navigation',
+*       _parentStep: [TestStepInfoImpl],
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224812075,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/chat.spec.js:8:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* [chromium] › src/test/e2e/chat.spec.js:48:3 › Chat › should send a message in chat
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/chat.spec.js:8:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@41',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@41',
+*       _title: 'Wait for navigation',
+*       _parentStep: [TestStepInfoImpl],
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224812295,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/chat.spec.js:8:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* [chromium] › src/test/e2e/forum.spec.js:22:3 › Forum › should navigate to forum page when authenticated
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/forum.spec.js:8:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@41',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@41',
+*       _title: 'Wait for navigation',
+*       _parentStep: [TestStepInfoImpl],
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224814313,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/forum.spec.js:8:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* [chromium] › src/test/e2e/forum.spec.js:34:3 › Forum › should display forum topics list
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/forum.spec.js:8:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@41',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@41',
+*       _title: 'Wait for navigation',
+*       _parentStep: [TestStepInfoImpl],
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224821185,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/forum.spec.js:8:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* [chromium] › src/test/e2e/forum.spec.js:48:3 › Forum › should create a new forum topic
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/forum.spec.js:8:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@41',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@41',
+*       _title: 'Wait for navigation',
+*       _parentStep: [TestStepInfoImpl],
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224825413,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/forum.spec.js:8:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* [chromium] › src/test/e2e/forum.spec.js:82:3 › Forum › should view forum topic details
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/forum.spec.js:8:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@41',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@41',
+*       _title: 'Wait for navigation',
+*       _parentStep: [TestStepInfoImpl],
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224825668,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/forum.spec.js:8:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* [chromium] › src/test/e2e/forum.spec.js:105:3 › Forum › should add comment to forum topic
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/forum.spec.js:8:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@41',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@41',
+*       _title: 'Wait for navigation',
+*       _parentStep: [TestStepInfoImpl],
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224827628,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/forum.spec.js:8:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* …src/test/e2e/navigation.spec.js:30:3 › Navigation › should show navigation links in header when authenticated
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/navigation.spec.js:32:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@40',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@40',
+*       _title: 'Wait for navigation',
+*       _parentStep: undefined,
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224838784,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/navigation.spec.js:32:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* … src/test/e2e/navigation.spec.js:51:3 › Navigation › should navigate to post creation page when authenticated
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/navigation.spec.js:53:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@40',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@40',
+*       _title: 'Wait for navigation',
+*       _parentStep: undefined,
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224839044,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/navigation.spec.js:53:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* …romium] › src/test/e2e/posts.spec.js:22:3 › Posts › should display posts list on home page when authenticated
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/posts.spec.js:8:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@41',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@41',
+*       _title: 'Wait for navigation',
+*       _parentStep: [TestStepInfoImpl],
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224841031,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/posts.spec.js:8:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* [chromium] › src/test/e2e/posts.spec.js:35:3 › Posts › should filter posts by type
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/posts.spec.js:8:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@41',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@41',
+*       _title: 'Wait for navigation',
+*       _parentStep: [TestStepInfoImpl],
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224848901,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/posts.spec.js:8:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* [chromium] › src/test/e2e/posts.spec.js:49:3 › Posts › should search posts
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/posts.spec.js:8:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@41',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@41',
+*       _title: 'Wait for navigation',
+*       _parentStep: [TestStepInfoImpl],
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224852197,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/posts.spec.js:8:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* [chromium] › src/test/e2e/posts.spec.js:67:3 › Posts › should create a new post when authenticated
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/posts.spec.js:8:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@41',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@41',
+*       _title: 'Wait for navigation',
+*       _parentStep: [TestStepInfoImpl],
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224852276,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/posts.spec.js:8:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* [chromium] › src/test/e2e/posts.spec.js:97:3 › Posts › should view post details
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/posts.spec.js:8:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@41',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@41',
+*       _title: 'Wait for navigation',
+*       _parentStep: [TestStepInfoImpl],
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224854346,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/posts.spec.js:8:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* [chromium] › src/test/e2e/profile.spec.js:22:3 › Profile › should navigate to profile page when authenticated
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/profile.spec.js:8:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@41',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@41',
+*       _title: 'Wait for navigation',
+*       _parentStep: [TestStepInfoImpl],
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224862279,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/profile.spec.js:8:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* [chromium] › src/test/e2e/profile.spec.js:34:3 › Profile › should view own profile
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/profile.spec.js:8:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@41',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@41',
+*       _title: 'Wait for navigation',
+*       _parentStep: [TestStepInfoImpl],
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224865498,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/profile.spec.js:8:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* [chromium] › src/test/e2e/profile.spec.js:48:3 › Profile › should edit profile
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/profile.spec.js:8:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@41',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@41',
+*       _title: 'Wait for navigation',
+*       _parentStep: [TestStepInfoImpl],
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224865544,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/profile.spec.js:8:26',
+*       cause: undefined
+*     }
+*   }
+* }
+* [chromium] › src/test/e2e/profile.spec.js:79:3 › Profile › should view other user profile
+* Login error: page.waitForURL: Timeout 10000ms exceeded.
+* =========================== logs ===========================
+* waiting for navigation to "**/home" until "load"
+* ============================================================
+*     at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)
+*     at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/profile.spec.js:8:26 {
+*   name: 'TimeoutError',
+*   [Symbol(step)]: {
+*     location: {
+*       file: '/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js',
+*       line: 42,
+*       column: 16,
+*       function: 'loginTestUser'
+*     },
+*     category: 'pw:api',
+*     title: 'Wait for navigation',
+*     apiName: 'page.waitForURL',
+*     params: { info: [Object] },
+*     group: undefined,
+*     stepId: 'pw:api@41',
+*     boxedStack: undefined,
+*     steps: [],
+*     attachmentIndices: [],
+*     info: TestStepInfoImpl {
+*       annotations: [],
+*       _testInfo: [TestInfoImpl],
+*       _stepId: 'pw:api@41',
+*       _title: 'Wait for navigation',
+*       _parentStep: [TestStepInfoImpl],
+*       skip: [Function (anonymous)]
+*     },
+*     complete: [Function: complete],
+*     endWallTime: 1766224867647,
+*     error: {
+*       message: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================',
+*       stack: 'TimeoutError: page.waitForURL: Timeout 10000ms exceeded.\n' +
+*         '=========================== logs ===========================\n' +
+*         'waiting for navigation to "**/home" until "load"\n' +
+*         '============================================================\n' +
+*         '    at loginTestUser (/Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/helpers.js:42:16)\n' +
+*         '    at /Users/rumeysaakgunileri/Documents/repos/SWE573_term_project/frontend/src/test/e2e/profile.spec.js:8:26',
+*       cause: undefined
+*     }
+*   }
+* }
+*   1 failed
+*     [chromium] › src/test/e2e/auth.spec.js:132:3 › Authentication Flow › should register new user ──
+*   27 skipped
+*   6 passed (1.8m)
+<img width="1312" height="661" alt="Ekran Resmi 2025-12-20 13 04 02" src="https://github.com/user-attachments/assets/863ab927-feb9-4f15-8bb6-98e1ba890dd6" />
