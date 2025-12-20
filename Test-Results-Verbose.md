@@ -1,3 +1,229 @@
+# Test Plan
+
+**Project:** The Hive - Time Bank Application  
+**Version:** 0.9  
+**Date:** December 19, 2025
+
+---
+
+## 1. Introduction
+
+### 1.1 Purpose
+This test plan document describes the testing approach, scope, and strategy for The Hive Time Bank Application. It provides a comprehensive guide for testing activities to ensure the application meets quality standards and functional requirements.
+
+### 1.2 Scope
+This test plan covers:
+- Backend API testing (Django REST Framework)
+- Frontend unit testing (React)
+- Frontend E2E testing (Playwright)
+- Integration testing
+- User acceptance testing
+
+### 1.3 Objectives
+- Verify all functional requirements are met
+- Ensure application stability and reliability
+- Validate user experience and interface usability
+- Confirm data integrity and security
+- Verify performance under normal conditions
+
+---
+
+## 2. Test Scope
+
+### 2.1 In-Scope
+- **Authentication & Authorization**
+  - User registration
+  - User login/logout
+  - Session management
+  - Password validation
+
+- **Post Management**
+  - Creating posts (Offer/Need)
+  - Viewing posts
+  - Filtering and searching posts
+  - Post details
+  - Post updates
+
+- **Proposal System**
+  - Creating proposals
+  - Accepting/rejecting proposals
+  - Proposal status management
+  - Time balance transactions
+
+- **Chat & Messaging**
+  - Chat creation
+  - Message sending/receiving
+  - Message read status
+  - Chat list management
+
+- **Forum**
+  - Forum topic creation
+  - Forum comments
+  - Topic viewing
+  - Comment management
+
+- **Profile Management**
+  - User profile creation
+  - Profile updates
+  - Profile viewing
+  - Time balance management
+
+- **Review System**
+  - Review creation
+  - Review validation
+  - Review averages calculation
+
+### 2.2 Out-of-Scope
+- Performance testing (load/stress)
+- Security penetration testing
+- Browser compatibility testing (limited to Chromium)
+- Mobile app testing
+- Third-party integration testing (Wikidata)
+
+---
+
+## 3. Test Strategy
+
+### 3.1 Testing Levels
+1. **Unit Testing**
+   - Backend: Django test framework
+   - Frontend: Jest + React Testing Library
+
+2. **Integration Testing**
+   - API endpoint testing
+   - Database integration
+   - Frontend-backend integration
+
+3. **E2E Testing**
+   - Playwright for user flow testing
+   - Critical user journeys
+
+4. **Regression Testing**
+   - Automated test suite execution
+   - Smoke testing after deployments
+
+### 3.2 Testing Types
+- **Functional Testing**: Verify features work as specified
+- **UI Testing**: Verify user interface elements
+- **API Testing**: Verify backend endpoints
+- **Data Validation**: Verify data integrity
+- **Error Handling**: Verify error scenarios
+
+---
+
+## 4. Test Environment
+
+### 4.1 Test Environment Setup
+- **Backend**: Django 4.x, PostgreSQL
+- **Frontend**: React 18.x, Node.js 18.x
+- **Testing Tools**:
+  - Django Test Framework
+  - Jest + React Testing Library
+  - Playwright
+- **Database**: PostgreSQL (test database)
+- **Containerization**: Docker Compose
+
+### 4.2 Test Data
+- Test users (rumeysa/123456)
+- Sample posts (Offer/Need)
+- Test proposals
+- Test chat conversations
+- Forum topics and comments
+
+---
+
+## 5. Test Schedule
+
+### 5.1 Test Phases
+1. **Phase 1: Unit Testing** (Week 1-2)
+   - Backend model tests
+   - Backend view tests
+   - Frontend component tests
+
+2. **Phase 2: Integration Testing** (Week 3)
+   - API integration tests
+   - Database integration tests
+
+3. **Phase 3: E2E Testing** (Week 4)
+   - Critical user flows
+   - Cross-feature testing
+
+4. **Phase 4: Regression Testing** (Ongoing)
+   - Automated test execution
+   - Bug fix verification
+
+### 5.2 Milestones
+- **M1**: Unit tests complete (60 backend, 33 frontend)
+- **M2**: E2E tests complete (29 tests)
+- **M3**: All critical bugs fixed
+- **M4**: Test documentation complete
+
+---
+
+## 6. Test Deliverables
+
+1. Test Plan (this document)
+2. Test Cases
+3. Test Scripts
+4. Test Results
+5. Test Summary Report
+6. Defect Reports
+7. Test Traceability Matrix
+
+---
+
+## 7. Risk Assessment
+
+### 7.1 High Risk Areas
+- Authentication flow (login/logout)
+- Time balance transactions
+- Proposal acceptance workflow
+- Real-time chat functionality
+
+### 7.2 Mitigation Strategies
+- Comprehensive unit test coverage
+- E2E tests for critical flows
+- Regular regression testing
+- Code reviews and pair testing
+
+---
+
+## 8. Entry and Exit Criteria
+
+### 8.1 Entry Criteria
+- Development code complete
+- Test environment ready
+- Test data prepared
+- Test cases reviewed and approved
+
+### 8.2 Exit Criteria
+- All critical test cases executed
+- All high-priority bugs fixed
+- Test coverage ≥ 60% (backend), ≥ 20% (frontend)
+- Test summary report approved
+- No critical bugs remaining
+
+---
+
+## 9. Roles and Responsibilities
+
+- **Test Lead**: Test planning and coordination
+- **Backend Testers**: API and backend testing
+- **Frontend Testers**: UI and frontend testing
+- **Automation Engineers**: E2E test development
+- **Developers**: Unit test development
+
+---
+
+## 10. Tools and Technologies
+
+- **Backend Testing**: Django Test Framework, pytest
+- **Frontend Unit Testing**: Jest, React Testing Library
+- **E2E Testing**: Playwright
+- **Test Reporting**: Jest coverage, Playwright HTML reports
+- **CI/CD**: GitHub Actions (if applicable)
+
+---
 # Backend Tests (Unit Tests & API Tests)
 ## API Tests
 * python manage.py test api.tests.test_views --verbosity=2
