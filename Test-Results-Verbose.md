@@ -73,13 +73,6 @@ This test plan covers:
   - Review validation
   - Review averages calculation
 
-### 2.2 Out-of-Scope
-- Performance testing (load/stress)
-- Security penetration testing
-- Browser compatibility testing (limited to Chromium)
-- Mobile app testing
-- Third-party integration testing (Wikidata)
-
 ---
 
 ## 3. Test Strategy
@@ -89,18 +82,9 @@ This test plan covers:
    - Backend: Django test framework
    - Frontend: Jest + React Testing Library
 
-2. **Integration Testing**
-   - API endpoint testing
-   - Database integration
-   - Frontend-backend integration
-
-3. **E2E Testing**
+2. **E2E Testing**
    - Playwright for user flow testing
    - Critical user journeys
-
-4. **Regression Testing**
-   - Automated test suite execution
-   - Smoke testing after deployments
 
 ### 3.2 Testing Types
 - **Functional Testing**: Verify features work as specified
@@ -135,87 +119,40 @@ This test plan covers:
 ## 5. Test Schedule
 
 ### 5.1 Test Phases
-1. **Phase 1: Unit Testing** (Week 1-2)
+1. **Phase 1: Unit Testing** 
    - Backend model tests
    - Backend view tests
    - Frontend component tests
 
-2. **Phase 2: Integration Testing** (Week 3)
+2. **Phase 2: Integration Testing** 
    - API integration tests
    - Database integration tests
 
-3. **Phase 3: E2E Testing** (Week 4)
+3. **Phase 3: E2E Testing** 
    - Critical user flows
    - Cross-feature testing
 
-4. **Phase 4: Regression Testing** (Ongoing)
+4. **Phase 4: Regression Testing** 
    - Automated test execution
    - Bug fix verification
 
 ### 5.2 Milestones
 - **M1**: Unit tests complete (60 backend, 33 frontend)
 - **M2**: E2E tests complete (29 tests)
-- **M3**: All critical bugs fixed
-- **M4**: Test documentation complete
+- **M3**: Test documentation complete
 
 ---
 
 ## 6. Test Deliverables
 
-1. Test Plan (this document)
+1. Test Plan 
 2. Test Cases
 3. Test Scripts
 4. Test Results
-5. Test Summary Report
-6. Defect Reports
-7. Test Traceability Matrix
 
 ---
 
-## 7. Risk Assessment
-
-### 7.1 High Risk Areas
-- Authentication flow (login/logout)
-- Time balance transactions
-- Proposal acceptance workflow
-- Real-time chat functionality
-
-### 7.2 Mitigation Strategies
-- Comprehensive unit test coverage
-- E2E tests for critical flows
-- Regular regression testing
-- Code reviews and pair testing
-
----
-
-## 8. Entry and Exit Criteria
-
-### 8.1 Entry Criteria
-- Development code complete
-- Test environment ready
-- Test data prepared
-- Test cases reviewed and approved
-
-### 8.2 Exit Criteria
-- All critical test cases executed
-- All high-priority bugs fixed
-- Test coverage ≥ 60% (backend), ≥ 20% (frontend)
-- Test summary report approved
-- No critical bugs remaining
-
----
-
-## 9. Roles and Responsibilities
-
-- **Test Lead**: Test planning and coordination
-- **Backend Testers**: API and backend testing
-- **Frontend Testers**: UI and frontend testing
-- **Automation Engineers**: E2E test development
-- **Developers**: Unit test development
-
----
-
-## 10. Tools and Technologies
+## 7. Tools and Technologies
 
 - **Backend Testing**: Django Test Framework, pytest
 - **Frontend Unit Testing**: Jest, React Testing Library
