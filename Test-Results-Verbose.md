@@ -1,4 +1,4 @@
-# Backend Tests Verbose (Unit Tests & API Tests)
+# Backend Tests (Unit Tests & API Tests)
 ## API Tests
 * python manage.py test api.tests.test_views --verbosity=2
 * Found 28 test(s).
